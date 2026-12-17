@@ -13,7 +13,7 @@ Add-Type -AssemblyName System.Drawing
 # ==========================================
 
 $Model = "llama3.2"
-$Version = "0.1"
+$Version = "0.2"
 
 # ==========================================
 # Farben
